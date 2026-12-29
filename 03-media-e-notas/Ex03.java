@@ -1,0 +1,26 @@
+public class Ex03 {
+
+     public static void main(String[] args) {
+
+          double N1, N2, N3, RES;
+
+          System.out.println("Bem-vindo ao software calculador de médias estudantis");
+
+          System.out.println("Digite a primeira nota");
+
+          N1 = Double.parseDouble(System.console().readLine());
+
+          System.out.println("Digite a segunda nota");
+
+          N2 = Double.parseDouble(System.console().readLine());
+
+          System.out.println("Digite a terceira nota");
+
+          N3 = Double.parseDouble(System.console().readLine());
+
+          RES = (N1 + N2 + N3) / 3;
+
+          System.out.println(RES);
+
+     }
+}
